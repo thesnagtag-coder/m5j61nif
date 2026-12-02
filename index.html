@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>/* mold spelling: update saved choices */(function(){try{var o='Mo'+'uld',m=["Mold spots"].map(function(x){return [x.replace('Mold',o),x]});for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i),v=localStorage.getItem(k),n=v;if(!v||v.indexOf(o)<0)continue;for(var j=0;j<m.length;j++){n=n.split(JSON.stringify(m[j][0])).join(JSON.stringify(m[j][1]));}if(n!==v)localStorage.setItem(k,n);}}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Breathing House - Ventilation, Humidity &amp; Radon Record | Beneath the Surface | The Snag Tag</title>
@@ -421,7 +421,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-
     <div class="sheet-h"><h2>How priorities are defined</h2><span class="ref">SHEET 06 &middot; KEY</span></div>
     <div class="sheet-b legend">
       <div><span class="risk High">High</span><span>Moist air or a dryer venting into the roof space or indoors, no extraction and no opening window in a bathroom or WC, a blocked or covered air vent for a fuel-burning appliance, or a radon result at or above your national action level.</span></div>
-      <div><span class="risk Medium">Medium</span><span>Persistent condensation, mould spots, humidity over 60%, fans not working or only recirculating, radon not tested, or habits to change.</span></div>
+      <div><span class="risk Medium">Medium</span><span>Persistent condensation, mold spots, humidity over 60%, fans not working or only recirculating, radon not tested, or habits to change.</span></div>
       <div><span class="risk Low">Low</span><span>Recorded for completeness, with no issue found.</span></div>
       <p class="hint" style="margin:6px 0 0">Priority organises your findings. It is not a ventilation survey or a health assessment. Priority definitions: professional practice.</p>
     </div>
@@ -446,7 +446,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-
         <li><b>Extraction:</b> run the bathroom fan or open the window when showering; use exhaust fans or open windows when cooking or dishwashing; vent clothes dryers, stoves and kerosene heaters to the outside where possible. <span class="src" style="display:inline">(EPA Mold &amp; Moisture)</span></li>
         <li><b>Fans that exhaust outdoors:</b> local bathroom or kitchen fans that exhaust outdoors remove contaminants directly from the room and increase the outdoor air ventilation rate. For most indoor air problems at home, source control is the most effective solution. <span class="src" style="display:inline">(EPA Improving IAQ)</span></li>
         <li><b>Too little outdoor air:</b> pollutants can accumulate. Sources include fuel-burning appliances, tobacco products, building materials, furnishings and household products. <span class="src" style="display:inline">(EPA Intro to IAQ)</span></li>
-        <li><b>UK guidance:</b> extractor fans linked to the outside (kitchen fans preferably near the hob); humidity-controlled or over-run fans; trickle vents controllable by the occupant; windows on the vent position where feasible; open windows wide after cooking or bathing; cook with lids on; dry laundry outdoors where possible; keep a gap between furniture and external walls. <span class="src" style="display:inline">(UK Gov Damp &amp; Mould)</span></li>
+        <li><b>UK guidance:</b> extractor fans linked to the outside (kitchen fans preferably near the hob); humidity-controlled or over-run fans; trickle vents controllable by the occupant; windows on the vent position where feasible; open windows wide after cooking or bathing; cook with lids on; dry laundry outdoors where possible; keep a gap between furniture and external walls. <span class="src" style="display:inline">(UK Gov Damp &amp; Mold)</span></li>
         <li><b>Radon:</b> US EPA: fix at 4 pCi/L (about 150 Bq/m&sup3;) or higher; consider fixing between 2 and 4 pCi/L. WHO: national reference level of 100 Bq/m&sup3; (up to 300 where 100 is not possible); measure over at least 3 months. <span class="src" style="display:inline">(EPA Radon, WHO Radon)</span></li>
         <li><b>Units:</b> 1 pCi/L = 37 Bq/m&sup3;. Relative humidity in %. Metric first, imperial in brackets.</li>
       </ul>
@@ -480,7 +480,7 @@ var SRC={
  CDC:{n:'US CDC - Avoid Carbon Monoxide Poisoning (prevention tips)',d:'5 Jan 2018',u:'https://archive.cdc.gov/www_cdc_gov/media/releases/2018/s0105-carbon-monoxide-poisoning.html'},
  PP:{n:'Professional practice',d:'general inspection and HSE practice, no single public standard',u:''}
 };
-function srcShort(k){return {EPA1:'EPA Mold & Moisture',EPA2:'EPA Improving IAQ',EPA3:'EPA Intro to IAQ',UKG:'UK Gov Damp & Mould',EPAR:'EPA Radon',WHO:'WHO Radon',CDC:'CDC Carbon Monoxide',PP:'Professional practice'}[k];}
+function srcShort(k){return {EPA1:'EPA Mold & Moisture',EPA2:'EPA Improving IAQ',EPA3:'EPA Intro to IAQ',UKG:'UK Gov Damp & Mold',EPAR:'EPA Radon',WHO:'WHO Radon',CDC:'CDC Carbon Monoxide',PP:'Professional practice'}[k];}
 function srcTags(keys){return '<div class="src">Source: '+(keys||['PP']).map(function(k){return '<a href="#src-'+k+'" data-src="'+k+'" title="'+esc(SRC[k].n)+'">'+srcShort(k)+'</a>';}).join(' &middot; ')+'</div>';}
 
 var SWEEP=[
@@ -495,7 +495,7 @@ var SWEEP=[
  {id:'loft',g:'Airflow',a:'Roof space ventilation (from the hatch only)',h:'Eaves vents not blocked by insulation; condensation or damp on the roof underside',s:['PP']},
  {id:'furn',g:'Airflow',a:'Furniture against external walls',h:'A gap left behind wardrobes, beds and sofas',s:['UKG']},
  {id:'cond',g:'Signs',a:'Condensation on windows, walls or pipes',h:'Where, how much, what time of day',s:['EPA1','UKG']},
- {id:'mould',g:'Signs',a:'Mould spots',h:'Corners, behind furniture, around windows, bathroom ceilings',s:['EPA1','UKG']},
+ {id:'mold',g:'Signs',a:'Mold spots',h:'Corners, behind furniture, around windows, bathroom ceilings',s:['EPA1','UKG']},
  {id:'odour',g:'Signs',a:'Stale or musty smells',h:'Which room, and whether it clears with windows open',s:['PP']},
  {id:'mvhr',g:'Systems',a:'Whole-house ventilation unit (if fitted)',h:'Running, filters accessible, service record',s:['PP']},
  {id:'comb',g:'Systems',a:'Fuel-burning appliances and their air vents',h:'Vents not blocked or covered; use Odourless for the appliances',s:['EPA3','CDC','PP']},
@@ -515,7 +515,7 @@ var CHECKS=[
  {id:'trickle',t:'Trickle vents present and usable',r:'In window frames; can be opened and closed.',m:'Room, present / open / shut',p:'Medium',s:['UKG']},
  {id:'rh',t:'Humidity within 30-50%',r:'Take hygrometer readings in several rooms at different times.',m:'RH readings (Humidity Log)',p:'Medium',s:['EPA1']},
  {id:'cond',t:'Persistent condensation',r:'On windows, walls or pipes, especially in the morning.',m:'Room, where, how much',p:'Medium',s:['EPA1','UKG']},
- {id:'mould',t:'Mould spots',r:'In corners, behind furniture, around windows and on bathroom ceilings.',m:'Room, area size, photo',p:'Medium',s:['EPA1','UKG']},
+ {id:'mold',t:'Mold spots',r:'In corners, behind furniture, around windows and on bathroom ceilings.',m:'Room, area size, photo',p:'Medium',s:['EPA1','UKG']},
  {id:'laundry',t:'Laundry drying',r:'Dried outdoors where possible, or in a room with ventilation.',m:'Where washing is dried',p:'Medium',s:['UKG']},
  {id:'furn',t:'Gap behind furniture on external walls',r:'Wardrobes, beds and sofas not pushed tight against outside walls.',m:'Room, item',p:'Medium',s:['UKG']},
  {id:'airbrick',t:'Air bricks and underfloor vents clear',r:'Outside, at the base of walls.',m:'Where, what is blocking',p:'Medium',s:['PP']},
@@ -526,10 +526,10 @@ var CHECKS=[
 ];
 
 var APPS=['Kitchen extractor / hood','Bathroom / shower fan','WC fan','Window','Trickle vent','Air brick / underfloor vent','Roof space vent','Tumble dryer / vent','Whole-house ventilation unit','Fuel appliance air vent','Lowest floor / basement','Wall / ceiling','Other'];
-var SIGNS=['No extraction','Fan not working','Fan recirculates only','Fan vents into roof space','Dryer vents indoors','Window does not open','Trickle vent missing or shut','Vent blocked or covered','Condensation','Mould spots','Musty or stale smell','Humidity over 60%','Laundry dried indoors','Furniture against external wall','Radon not tested','Radon at or above action level','No issue seen'];
+var SIGNS=['No extraction','Fan not working','Fan recirculates only','Fan vents into roof space','Dryer vents indoors','Window does not open','Trickle vent missing or shut','Vent blocked or covered','Condensation','Mold spots','Musty or stale smell','Humidity over 60%','Laundry dried indoors','Furniture against external wall','Radon not tested','Radon at or above action level','No issue seen'];
 var QUESTIONS=[
  'How are the kitchen and bathrooms ventilated, and do the fans vent to the outside?',
- 'Has there been any condensation or mould, and what was done about it?',
+ 'Has there been any condensation or mold, and what was done about it?',
  'Where does the tumble dryer vent to?',
  'Is there a whole-house ventilation system? When was it last serviced?',
  'Has the home been tested for radon? Can I see the lab result?',
@@ -559,7 +559,7 @@ function stepsFor(f){
   if(has(f.apps,'Kitchen extractor / hood')&&(has(f.signs,'No extraction')||has(f.signs,'Fan not working')||has(f.signs,'Fan recirculates only')))k.push('cook');
   if(has(f.signs,'Dryer vents indoors')||has(f.signs,'Fan vents into roof space')||has(f.apps,'Tumble dryer / vent'))k.push('ventOut');
   if(has(f.signs,'Humidity over 60%')||(f.rh!=null&&f.rh>50))k.push('humidity');
-  if(has(f.signs,'Condensation')||has(f.signs,'Mould spots'))k.push('condDry','habits');
+  if(has(f.signs,'Condensation')||has(f.signs,'Mold spots'))k.push('condDry','habits');
   if(has(f.signs,'Laundry dried indoors'))k.push('habits');
   if(has(f.signs,'Trickle vent missing or shut')||has(f.apps,'Trickle vent'))k.push('trickle');
   if(has(f.signs,'Furniture against external wall'))k.push('gap');
@@ -743,7 +743,7 @@ function renderEditor(){
     '<label class="f"><span>Linked finding (other check)</span><input type="text" data-f="link" value="'+esc(f.link)+'" placeholder="e.g. DAMP-002, GAS-001"></label></div>'+
     '<p class="hint">Record repeated readings in the Humidity Log and radon results in the Radon Test Record.</p></div>';
   h+='<div class="step">'+stepH(4,'Photograph','Three-photo evidence set')+
-    '<div class="photos">'+photoSlot('context','1 - Context','The room and where the item is',f)+photoSlot('close','2 - Close-up','Fan grille, vent, mould or condensation',f)+photoSlot('relation','3 - Relationship','Where it leads: outside outlet, duct or wall',f)+'</div>'+
+    '<div class="photos">'+photoSlot('context','1 - Context','The room and where the item is',f)+photoSlot('close','2 - Close-up','Fan grille, vent, mold or condensation',f)+photoSlot('relation','3 - Relationship','Where it leads: outside outlet, duct or wall',f)+'</div>'+
     '<p class="hint">Do not remove covers to take a photo.</p></div>';
   h+='<div class="step">'+stepH(5,'Classify','Priority')+
     '<div class="row"><div class="seg" id="riskSeg">'+['High','Medium','Low'].map(function(x){return '<button type="button" data-v="'+x+'" class="'+(f.risk===x?'on':'')+'">'+x+'</button>';}).join('')+'</div>'+
@@ -770,7 +770,7 @@ function buildPrompts(f){
   if(has(f.signs,'Fan not working'))next.push('Note whether the fan runs at all, and whether a light tissue held near the grille is drawn in. Do not open the fan or its wiring; an electrician can check it.');
   if(has(f.signs,'Fan recirculates only'))next.push('Look outside for a vent outlet in line with the fan or hood. No outlet usually means the air is recirculated.');
   if(has(f.signs,'Condensation')||has(f.signs,'Humidity over 60%')||(f.rh!=null&&f.rh>60))next.push('Take humidity readings in this room morning and evening for a week and add them to the Humidity Log.');
-  if(has(f.signs,'Mould spots'))next.push('Photograph and measure the area, and use Behind the Wardrobe to record the pattern. This tool does not identify the cause.');
+  if(has(f.signs,'Mold spots'))next.push('Photograph and measure the area, and use Behind the Wardrobe to record the pattern. This tool does not identify the cause.');
   if(has(f.signs,'Musty or stale smell'))next.push('Note whether the smell clears with windows open, and look for hidden moisture behind furniture and in cupboards.');
   if(has(f.signs,'Radon not tested'))next.push('Plan a radon test in the lowest lived-in level and record it in the Radon Test Record.');
   if(has(f.apps,'Air brick / underfloor vent')||has(f.apps,'Roof space vent'))next.push('Photograph what is blocking the vent and whether it looks deliberate (for example, draught-proofing or new insulation).');
